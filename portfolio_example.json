@@ -1,0 +1,24 @@
+{
+  "holdings": [
+    {
+      "coin": "BTCUSDT",
+      "amount": 0.5,
+      "buy_price": 45000.00
+    },
+    {
+      "coin": "ETHUSDT",
+      "amount": 10.0,
+      "buy_price": 2800.00
+    },
+    {
+      "coin": "SOLUSDT",
+      "amount": 100.0,
+      "buy_price": 95.00
+    },
+    {
+      "coin": "BNBUSDT",
+      "amount": 5.0,
+      "buy_price": 350.00
+    }
+  ]
+}
